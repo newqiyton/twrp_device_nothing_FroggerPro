@@ -51,7 +51,7 @@ Manifest        | https://github.com/nebrassy/platform_manifest_twrp_aosp.git
     - [x] Touchscreen
     - [x] MTP
     - [x] Filesystem/Mounts
-    - [ ] Slot switch
+    - [x] Slot switch
     - [x] Haptics
 - [x] Settings persistence
 - [x] Data decryption

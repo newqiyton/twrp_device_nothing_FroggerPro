@@ -1,6 +1,6 @@
 <!--
     Input:
-        device/qcom/volcano/manifest_volcano.xml
+        device/qcom/sun/manifest_sun.xml
 -->
 <manifest version="4.0" type="device" target-level="8">
     <hal format="hidl">
@@ -18,6 +18,15 @@
         <transport>hwbinder</transport>
         <fqname>@1.1::IBluetoothHci/default</fqname>
     </hal>
+    <hal format="hidl">
+        <name>android.hardware.boot</name>
+        <transport>hwbinder</transport>
+        <version>1.2</version>
+        <interface>
+        <name>IBootControl</name>
+         <instance>default</instance>
+       </interface>
+   </hal>
     <hal format="aidl">
         <name>android.hardware.gatekeeper</name>
         <fqname>IGatekeeper/default</fqname>

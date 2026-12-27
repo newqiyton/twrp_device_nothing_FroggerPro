@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/nothing/froggerpro
+DEVICE_PATH := device/nothing/FroggerPro
 
 # For building with minimal manifest
 ALLOW_MISSING_DEPENDENCIES := true
@@ -119,6 +119,8 @@ TARGET_USES_MKE2FS := true
 
 # System Properties
 TARGET_SYSTEM_PROP := $(DEVICE_PATH)/system.prop
+# Vendor Properties
+TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
 # Verified Boot
 BOARD_AVB_ENABLE := true
@@ -146,3 +148,5 @@ PLATFORM_VERSION := 16.1.0
 # Sepolicy
 BOARD_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy
 
+# OTA
+TARGET_OTA_ASSERT_DEVICE := FroggerPro,froggerpro

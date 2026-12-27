@@ -6,5 +6,5 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/twrp_froggerpro.mk
+    $(LOCAL_DIR)/twrp_FroggerPro.mk
 

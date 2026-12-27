@@ -44,5 +44,4 @@
 /keystore         emmc      /dev/block/bootdevice/by-name/keystore        flags=backup=1;subpartitionof=/ssd
 
 # Removable partitions
-/storage               auto        /data/media                                            flags=display="Internal Storage";backup=1;usermrf;fsflags="bind,utf8";removable
 /usb_otg               auto        /dev/block/sdg1                    /dev/block/sdg      flags=display="USB-Storage";fsflags="utf8,sync";storage;formattable;removable

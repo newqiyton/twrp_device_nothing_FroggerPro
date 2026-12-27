@@ -26,6 +26,9 @@ on property:twrp.all.users.decrypted=true
     stop vendor.ssgtzd
     stop vendor.gatekeeper-qti
 
+    # Child mount left by decryption blocks unmounting /data
+    umount /data/user/0
+
 # Runs after decryption
 on property:twrp.all.users.decrypted=true
     write /sys/bus/platform/devices/1d84000.ufshc/auto_hibern8 10000

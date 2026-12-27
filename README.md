@@ -14,6 +14,7 @@ CPU                     | Octa-core (1x2.8 GHz Cortex-720 & 4x2.4 GHz Cortex-720
 GPU                     | Adreno 722
 Memory                  | 8/12 GB RAM
 Shipped Android version | Android 16 (Nothing OS 4.0)
+Latest Android version  | Android 17 (Nothing OS 5.0)
 Storage                 | 128/256 GB UFS 3.1
 Micro SD                | None
 Battery                 | Non-removable 5080 mAh
